@@ -1,5 +1,3 @@
-# Anything Dropdown
-
 The **"Anything Dropdown"** is a simple dropdown that allows you to specify any type of UI elements. The most common type of application would be icons. However, it should be noted that this is only a show/hide type of dropdown, and the implementation of it is UP TO YOU. This dropdown just provides the functionality required for "click to show/hide" the dropdown selection.
 
 ## Files
